@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frieren Merch Store | Home</title>
+  <link rel="stylesheet" href="css/merch.css">
+</head>
+<body>
+
+  <header>
+    <h1> Frieren Beyond Journey's End Merch</h1>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="product.html">Products</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-banner">
+      <div class="hero-text">
+        <h2>Welcome, Adventurer!</h2>
+        <p>Step into our official-style <strong>Frieren: Beyond Journey's End</strong> merchandise shop. Explore manga sets, prelude novels, iconic jewelry, hero outfits, and collector figurines inspired by Frieren and Himmel's journey.</p>
+        <a href="product.html" class="btn">Browse All Merch</a>
+      </div>
+      <img src="images/welcome.png" alt="Frieren Welcome Character" class="hero-img">
+    </section>
+
+    <div class="home-grid">
+      <section id="signup-section">
+        <h2>Create Adventurer Profile</h2>
+        <form action="#" method="post">
+          <div class="form-group">
+            <label for="username">Username (lowercase letters, numbers &amp; 1 special character):</label>
+            <input 
+              type="text" 
+              id="username" 
+              name="username" 
+              placeholder="e.g. frieren_01" 
+              pattern="(?=.*[a-z])(?=.*[0-9])(?=.*[^a-z0-9])[^A-Z\s]+" 
+              title="Use only lowercase letters, numbers, and at least one special character (like _ or @)." 
+              required>
+          </div>
+          <div class="form-group">
+            <label for="pfp">Upload Profile Picture:</label>
+            <input type="file" id="pfp" name="pfp" accept="image/*" required>
+          </div>
+          <button type="submit" class="btn">Save Profile</button>
+        </form>
+      </section>
+
+      <section id="cart-section">
+        <h2>Your Cart Folder</h2>
+        <p>Adjust item quantities before proceeding to checkout:</p>
+
+        <div class="cart-item">
+          <span><strong>Mirrored Lotus Ring</strong> ($24.99)</span>
+          <label>Qty: <input type="number" value="1" min="1"></label>
+        </div>
+
+        <div class="cart-item">
+          <span><strong>Flamme's Earrings</strong> ($16.99)</span>
+          <label>Qty: <input type="number" value="1" min="1"></label>
+        </div>
+
+        <button type="button" class="btn">Proceed to Checkout</button>
+
+        <div id="empty-cart-box">
+          <p><small><strong>Empty Cart Mode:</strong> Checkout stays locked until at least 1 item is added.</small></p>
+          <button type="button" class="btn" disabled>Checkout (0 Items)</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Beyond Journey's End Merch Store | ICT Project</p>
+  </footer>
+
+</body>
+</html>
